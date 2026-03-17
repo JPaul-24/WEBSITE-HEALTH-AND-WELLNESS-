@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Remove link underline */
+.tip-link {
+    text-decoration: none;
+}
+
+/* Card Design */
+.tip-card {
+    background: white;
+    padding: 25px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hover Effect */
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.tip-card h3 {
+    color: #2c7a7b;
+    margin-bottom: 10px;
+}
+
+.tip-card p {
+    color: #555;
+    line-height: 1.5;
+}
